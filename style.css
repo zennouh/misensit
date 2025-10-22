@@ -48,8 +48,120 @@ li {
 /* ==================   Main   ================================= */
 
 .container {
-  padding: 10px;
+  padding: 50px 100px;
+  display: flex;
+  justify-content: space-evenly;
 }
 
 .gallery {
+  margin: 0 40px;
+}
+
+.main-img {
+  background-color: grey;
+  height: 500px;
+  width: 400px;
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-img img {
+  height: 100px;
+  width: 100px;
+}
+
+.main-img img:hover {
+  zoom: 1.3;
+}
+
+.back-arrow {
+  position: absolute;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  background-color: white;
+  left: 5px;
+  top: 250px;
+  transform: translateY(-25px);
+}
+.forword-arrow {
+  position: absolute;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  background-color: white;
+  right: 5px;
+  top: 250px;
+  transform: translateY(-25px);
+}
+
+.option-img {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 5px;
+}
+
+.option-img .opt {
+  height: 50px;
+  width: 50px;
+  background-color: rgb(154, 154, 154);
+  border-radius: 10px;
+}
+.selected-img {
+  border: 2px solid black;
+}
+
+.info {
+}
+
+h2 {
+  margin: 10px 0;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.desc {
+  color: rgb(127, 126, 126);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.size .title {
+  font-size: 26px;
+}
+
+.size .types {
+  margin-top: 10px;
+  display: flex;
+}
+
+.types .type {
+  border-radius: 40px;
+  border: 2px solid black;
+  height: 50px;
+  width: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 15px;
+}
+
+.types .type .one {
+  background-color: black;
+  color: white;
 }
